@@ -45,14 +45,13 @@ export default function Home() {
             <tr>
               <th>ID</th>
               <th>Nome</th>
-              <th>Ações</th>
             </tr>
           </thead>
           <tbody>
             {students.map((student) => (
               <tr key={student.id}>
                 <td>{student.id}</td>
-                <td>{student.nome}</td>
+                <td>{student.nome}</td>                
                 <td>
                   <Button
                     as={Link}

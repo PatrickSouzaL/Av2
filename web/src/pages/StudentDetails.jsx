@@ -59,12 +59,11 @@ export default function StudentDetails() {
       <Card>
         <Card.Body>
           <Card.Title>{student.nome}</Card.Title>
-          <Card.Text>
-            <strong>ID:</strong> {student.id}
-          </Card.Text>
-          {/* Ajuste estes campos de acordo com o que a API realmente retorna */}
-          {/* <Card.Text><strong>Email:</strong> {student.email}</Card.Text> */}
-          {/* <Card.Text><strong>Curso:</strong> {student.curso}</Card.Text> */}
+          <Card.Text><strong>ID:</strong> {student.id}</Card.Text>          
+          <Card.Text><strong>Nome:</strong> {student.nome}</Card.Text>          
+          <Card.Text><strong>Turma:</strong> {student.turma}</Card.Text>  
+          <Card.Text><strong>Curso:</strong> {student.curso}</Card.Text>  
+          <Card.Text><strong>Matricula:</strong> {student.matricula}</Card.Text>  
           <Button as={Link} to="/" variant="secondary">
             Voltar
           </Button>
